@@ -8,8 +8,16 @@
 
 html,
 body {
-  font-family: "Source Sans Pro", -apple-system, system-ui, BlinkMacSystemFont,
-    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family:
+    "Source Sans Pro",
+    -apple-system,
+    system-ui,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
 }
 
 .site-footer {
@@ -124,6 +132,10 @@ body {
   background-color: red;
 }
 
+.green {
+  background-color: green !important;
+}
+
 .addArticle {
   margin-bottom: 10px;
 }
@@ -156,4 +168,36 @@ body {
   .navbar-brand > img {
     max-height: 80px;
   }
+}
+#reading-list {
+  list-style: none;
+  padding: 0;
+}
+
+#reading-list li {
+  display: flex;
+  align-items: flex-start;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+#reading-list li p {
+  margin: 0;
+}
+
+#reading-list img {
+  width: 120px;
+  margin-right: 20px;
+}
+
+#reading-list li img {
+  width: 120px;
+  margin-right: 20px;
+}
+
+#reading-list li div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }

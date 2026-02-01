@@ -21,3 +21,34 @@ const books = [
   },
 ];
 
+// ...
+
+const readingList = document.querySelector("#reading-list");
+books.forEach((book) => {
+  const li = document.createElement("li");
+
+  const img = document.createElement("img");
+  img.src = book.bookCoverImage;
+
+  const textDiv = document.createElement("div");
+
+  const title = document.createElement("p");
+  title.innerText = book.title;
+
+  const author = document.createElement("p");
+  author.innerText = book.author;
+
+  textDiv.appendChild(title);
+  textDiv.appendChild(author);
+
+  li.appendChild(img);
+  li.appendChild(textDiv);
+
+  if (book.alreadyRead) {
+    li.classList.add("green");
+  } else {
+    li.classList.add("red");
+  }
+
+  readingList.appendChild(li);
+});
