@@ -1,1 +1,78 @@
-/** Write your CSS in here **/
+
+body {
+  background-color: #ef9f3f; 
+  font-family: "Georgia", serif; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+
+#quote,
+#author,
+#new-quote {
+  box-sizing: border-box;
+}
+
+.container {
+  background-color: white;
+  padding: 50px 80px;
+  max-width: 900px;
+  border-radius: 0;
+  box-shadow: none;
+  color: #ef9f3f;
+  text-align: left;
+  position: relative;
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: 500;
+  margin: 0 20px;
+  user-select: none;
+}
+
+
+#quote {
+  position: relative;
+  padding-left: 50px;
+  font-style: normal;
+  font-weight: 500;
+}
+
+
+#quote::before {
+  content: "“";
+  font-weight: 900;
+  font-size: 50px;
+  position: absolute;
+  left: 0;
+  top: -10px;
+  color: #ef9f3f;
+}
+
+
+#author {
+  margin-top: 40px;
+  font-weight: 700;
+  font-size: 18px;
+  text-align: right;
+}
+
+
+#new-quote {
+  background-color: #ef9f3f;
+  border: none;
+  padding: 12px 24px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  float: right;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+#new-quote:hover {
+  background-color: #d6862b;
+}
